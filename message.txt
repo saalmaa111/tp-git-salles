@@ -1,1 +1,3 @@
-Votre reservation est validee avec succes.
+Votre reservation est validee avec succes et Votre reservation est en cours de traitement.
+
+
